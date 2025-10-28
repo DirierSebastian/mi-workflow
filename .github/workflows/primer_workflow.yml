@@ -1,4 +1,4 @@
-name: CI Simple
+name: CI Python
 on: [push]
 
 jobs:
@@ -8,5 +8,7 @@ jobs:
       - name: Checkout código
         uses: actions/checkout@v3
 
-      - name: Ejecutar script
-        run: echo '¡Hola desde GitHub Actions!'
+      - name: Ejecutar script Python
+        run: |
+          echo "Ejecutando script..."
+          python3 hola.py
